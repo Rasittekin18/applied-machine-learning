@@ -144,6 +144,12 @@ streamlit run app.py
 ```
 Uygulama otomatik olarak varsayılan tarayıcınızda (`http://localhost:8501`) açılacaktır.
 
+### 4. Docker ile Tek Komutta Başlatın
+```bash
+docker compose up --build
+```
+Tarayıcıdan `http://127.0.0.1:8501` adresini açabilirsiniz.
+
 ### 4. Test Paketini Çalıştırın
 Tüm birim ve entegrasyon testlerini doğrulamak için:
 ```bash
@@ -181,6 +187,9 @@ JobFit_AI/
 │   └── test_app_flow.py
 ├── app.py                         # Streamlit web arayüzü
 ├── requirements.txt               # Kütüphane bağımlılıkları
+├── Dockerfile                     # Konteyner imaj tanımı
+├── docker-compose.yml             # Tek komutla Docker başlatma
+├── .dockerignore                  # Docker bağlam hariç tutmaları
 ├── TODO.md                        # Aşamalı ilerleme takip belgesi
 ├── INTERVIEW_PREP.md              # Teknik mülakat savunma rehberi
 └── README.md                      # Proje dokümantasyonu

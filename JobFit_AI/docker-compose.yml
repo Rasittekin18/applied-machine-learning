@@ -1,0 +1,7 @@
+services:
+  jobfit-ai:
+    build: .
+    container_name: jobfit-ai
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
