@@ -9,6 +9,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific-013243?logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
+[![CI](https://github.com/Rasittekin18/applied-machine-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/Rasittekin18/applied-machine-learning/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-teal)
 
 <br/>
