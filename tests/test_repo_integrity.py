@@ -41,7 +41,11 @@ def test_all_python_files_parse_and_project_readmes_exist():
         d for d in REPO_ROOT.iterdir() if d.is_dir() and d.name not in IGNORED_TOP_DIRS
     ]
     assert len(project_dirs) >= 11
-    missing = [d.name for d in project_dirs if not (d / "README.md").exists()]
+    missing = [
+        d.name
+        for d in project_dirs
+        if not any(p.name == "README.md" for p in d.iterdir())
+    ]
     assert not missing, f"README.md eksik proje klasörleri: {missing}"
 
 
